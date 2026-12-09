@@ -90,9 +90,8 @@ The security of RSA relies on the difficulty of factoring large numbers; thus, c
 
 
 ## Output:
-<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/3b2f51e9-611c-4cca-b325-86e84dd40eb5" />
 <img width="681" height="765" alt="image" src="https://github.com/user-attachments/assets/55529456-2785-45c8-81d6-3aef23fbb00b" />
-
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/3b2f51e9-611c-4cca-b325-86e84dd40eb5" />
 
 
 ## Result:
